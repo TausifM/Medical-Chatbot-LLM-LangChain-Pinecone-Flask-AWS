@@ -21,7 +21,7 @@ A conversational AI chatbot for medical queries, built with LangChain, Flask, AW
 
 1. **Clone the repository**
     ```bash
-    git clone https://github.com/yourusername/medical-chatbot.git
+    git clone https://github.com/TausifM/Medical-Chatbot-LLM-LangChain-Pinecone-Flask-AWS
     cd medical-chatbot
     ```
 
