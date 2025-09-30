@@ -25,16 +25,23 @@ A conversational AI chatbot for medical queries, built with LangChain, Flask, AW
     cd medical-chatbot
     ```
 
-2. **Install dependencies**
+2. **Steps to create a conda environment**
+    ```bash
+    conda create -n medical-chatbot python=3.10 -y
+    conda activate medical-chatbot
+    conda env list # to check the environment
+    ```
+
+3. **Install dependencies**
     ```bash
     pip install -r requirements.txt
     ```
 
-3. **Set up environment variables**
+4. **Set up environment variables**
     - AWS credentials
     - Pinecone API key
 
-4. **Run the Flask app**
+5. **Run the Flask app**
     ```bash
     flask run
     ```
